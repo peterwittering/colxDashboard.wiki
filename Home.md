@@ -1,3 +1,3 @@
 Welcome to the colxDashboard wiki!
 
-![Screenshot](/images/demo.png)
+![Screenshot](https://github.com/peterwittering/colxDashboard/blob/master/images/demo.png?raw=true)
