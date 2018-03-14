@@ -1,3 +1,3 @@
 Welcome to the colxDashboard wiki!
 
-![Screenshot](../images/demo.png)
+![Screenshot](/images/demo.png)
