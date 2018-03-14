@@ -1,3 +1,7 @@
-Welcome to the colxDashboard wiki!
+# colxDashboard v0.1
+
+Information Radiator (Dashboard) designed to monitor the price of ColossusXT.
+
+Simply download and open colxDashboard.html to run locally or host the package.
 
 ![Screenshot](https://github.com/peterwittering/colxDashboard/blob/master/images/demo.png?raw=true)
